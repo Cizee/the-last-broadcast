@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>The Last Broadcast</title>
+<meta name="claude:search" content="Site vitrine fictif pour l’album The Lost Tapes de Noah Vane. On explore les archives d’une radio de 1994, on écoute une ambiance et on ouvre un cadenas à code. Style poste radio et cassettes.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;700&family=Space+Mono&family=DM+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#archives">The Archives</a><a href="#album">The Album</a><a href="#frequency">Find the Frequency</a><a href="#collector">Collector</a></nav>
+<main>
+<section id="home"><h1><span>The last</span>Broadcast</h1>
+<p class="m">THE SIGNAL NEVER DIED.</p>
+<div class="wave"></div>
+<p>En 1994, une fréquence s’est éteinte. Trente ans plus tard, le signal revient.</p>
+<p><b>The Lost Tapes</b> : huit titres retrouvés de Noah Vane.</p>
+<a class="btn" href="#archives">Discover the archives</a><a class="btn alt" href="#frequency">Find the frequency</a>
+<video controls playsinline preload="metadata" poster="cover.jpg" src="spot.mp4"></video>
+</section>
+<section id="archives">
+<h2>The Story</h2>
+<div class="g">
+<ol class="time">
+<li><b>1994</b>
+<h3>The original transmission</h3>
+<p>RADIO 09, station britannique née dans l’esprit de Bristol, diffuse son émission nocturne. Noah Vane enregistre des morceaux qui ne seront jamais publiés.</p>
+<li><b>1994</b>
+<h3>The disappearance</h3>
+<p>La station cesse brutalement d’émettre. Les bandes disparaissent avec les archives de l’émission.</p>
+<li><b>2026</b>
+<h3>The recovery</h3>
+<p>Les anciennes bandes sont retrouvées, restaurées et numérisées.</p>
+<li><b>2027</b>
+<h3>The return</h3>
+<p>OFF SIGNAL révèle The Lost Tapes au public.</p></ol>
+<div>
+<div class="paper">ARCHIVE 09.94<br>STATION : RADIO 09<br>ANIMATEUR : NOAH VANE<br>ÉMISSION : THE LAST BROADCAST<br>BANDES : DISPARUES<br><br><span class="stamp">RETROUVÉES 2026</span></div>
+<figure><img src="radio.jpg" alt="Le poste de la station" loading="lazy"><figcaption>Le poste de la station</figcaption></figure>
+<figure><img src="bande.jpg" alt="Bande magnétique" loading="lazy"><figcaption>Bande magnétique</figcaption></figure></div></div>
+<a class="btn" href="#album">Discover the album</a>
+</section>
+<section id="album">
+<h2>The Lost Tapes</h2>
+<div class="g">
+<figure><img src="cover.jpg" alt="Pochette officielle" loading="lazy"><figcaption>Pochette officielle</figcaption></figure>
+<div>
+<h3>Noah Vane</h3>
+<p>Trip-hop, ambient, downtempo et électronique alternative.</p>
+<ol class="m">
+<li>Night Transmission
+<li>Frequency 09
+<li>Empty Streets
+<li>Static Dreams
+<li>No Signal
+<li>After Midnight
+<li>Lost Connection
+<li>The Last Broadcast</ol>
+<p>Ambiance du spot de campagne :</p>
+<audio controls preload="none" src="ambiance.mp3"></audio></div></div>
+<button onclick="this.nextElementSibling.hidden=false">Discover the album</button>
+<p hidden>Huit transmissions nocturnes, de l’intro atmosphérique au final cinématographique. Disponible en édition numérique avec livret, ou en cassette collector.</p>
+<a class="btn alt" href="#collector">Pre-order</a>
+</section>
+<section id="frequency">
+<h2>Find the Frequency</h2>
+<div id="play">
+<p>Une dernière transmission est verrouillée.</p>
+<p class="m">Indice : numéro de la station + les deux derniers chiffres de l’année de disparition.</p>
+<form id="lock"><input id="code" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="Code à quatre chiffres" placeholder="0000"><br><button>Déverrouiller</button>
+<p class="m" id="msg" aria-live="polite"></p></form></div>
+<div id="win" hidden>
+<h3>Signal restauré</h3>
+<p>Participez au tirage au sort fictif pour le coffret collector : cassette, affiche RADIO 09 et carte d’archive numérotée.</p>
+<form class="demo">
+<label>Prénom <input required></label>
+<label>E-mail <input type="email" required></label>
+<label><input type="checkbox" required> J’accepte le règlement fictif (simulation, une participation par e-mail)</label><button>Valider ma participation</button></form>
+<p class="paper">Code promo simulé : RADIO94 (-10 %)</p><a class="btn alt" href="#collector">Voir le coffret</a></div>
+</section>
+<section id="collector">
+<h2>The Archive Edition</h2>
+<div class="g">
+<figure><img src="cassette.jpg" alt="Cassette audio The Lost Tapes" loading="lazy"><figcaption>Cassette audio The Lost Tapes</figcaption></figure>
+<figure>
+<div class="poster">RADIO 09<br>LAST<br>BROADCAST<br>1994</div><figcaption>Affiche RADIO 09</figcaption></figure>
+<figure>
+<div class="paper">CARTE D’ARCHIVE<br>N° ___ / ___<br>NOAH VANE<br>THE LOST TAPES<br><br><span class="stamp">09.94</span></div><figcaption>Carte d’archive numérotée</figcaption></figure></div>
+<h3>Précommande simulée</h3>
+<form class="demo">
+<label>E-mail <input type="email" required></label><button>Pre-order</button></form>
+<p class="m">Aucun paiement, aucune vente.</p>
+</section>
+</main>
+<footer>
+<h3>OFF SIGNAL</h3>
+<p>We make stories impossible to ignore.</p>
+<p><a href="#home">Home</a> &nbsp; <a href="#archives">The Archives</a> &nbsp; <a href="#album">The Album</a> &nbsp; <a href="#frequency">Find the Frequency</a> &nbsp; <a href="#collector">Collector</a> &nbsp; </p>
+<p class="m">Projet réalisé par Clothilde, Yan, Jessy, Adriano, Rohan, Manele et Sébastien
+.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
